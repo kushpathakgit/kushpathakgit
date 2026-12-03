@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,45:0EA5E9,100:7C3AED&height=210&section=header&text=KUSH%20PATHAK&fontSize=58&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=SOFTWARE%20ENGINEER%20%7C%20BACKEND%20%26%20FULL-STACK%20DEVELOPER&descSize=15&descAlignY=60&descColor=CBD5E1" width="100%" alt="Kush Pathak profile banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,45:0EA5E9,100:7C3AED&height=210&section=header&text=KUSH%20PATHAK&fontSize=58&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=SOFTWARE%20ENGINEER%20%7C%20BACKEND%20%26amp%3B%20FULL-STACK%20DEVELOPER&descSize=15&descAlignY=60" width="100%" alt="Kush Pathak profile banner"/>
 
 <br/>
 
@@ -158,7 +158,7 @@ Engineered a distributed order processing system designed to handle concurrent p
 <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot"/>
 <img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Apache Kafka"/>
 <img src="https://img.shields.io/badge/gRPC-244C5A?style=flat-square" alt="gRPC"/>
-<img src="https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS"/>
+<img src="https://img.shields.io/badge/AWS-FF9900?style=flat-square" alt="AWS"/>
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
 
 </div>
